@@ -33,4 +33,4 @@ This project is licensed under the [MIT License](https://opensource.org/licenses
 
 ## Author
 
-Developed by [최서빈](https://github.com/20262722)
+Developed by [최서빈](https://github.com/seobinc)
